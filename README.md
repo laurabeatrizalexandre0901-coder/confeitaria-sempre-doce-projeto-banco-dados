@@ -1,6 +1,6 @@
-## Projeto de Banco de Dados
+# Projeto de Banco de Dados
 
-** Nome do Projeto ** : Site da Confeitaria Sempre Doce 
+** Nome do Projeto **: Site da Confeitaria Sempre Doce 
 **Equipe de Desenvolvimento**: Laura e Sophia
 
 ## 1.Visão geral do Sistema (Escopo)
@@ -14,10 +14,11 @@ A ** confeitaria Sempre Doce ** deseja expandir sua atuação criando um site pa
  - Telefone
  - E-mail
  - Endereço
+ - Endereço (logradouro, bairro, CEP, cidade)
  
   **RF02** : O sistema deve permitir que o cliente envie uma mensagem com as informações do seu pedido, a mensagem será enviada via formulário do sistema preenchendo os seguintes campos:  
- - Nome
- - E-mail
+ - Nome 
+ - E-mail 
  - Telefone
  - Endereço 
  - Texto de mensagem
