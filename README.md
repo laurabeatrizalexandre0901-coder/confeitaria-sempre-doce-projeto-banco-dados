@@ -23,4 +23,6 @@ A ** confeitaria Sempre Doce ** deseja expandir sua atuação criando um site pa
  - Endereço 
  - Texto de mensagem
 
+## Modelagem Conceitual
+![](Captura%20de%20tela%202026-08-11%20143751.png)
  
