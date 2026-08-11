@@ -1,6 +1,6 @@
 ## Projeto de Banco de Dados
 
-** Nome do Projeto **: Site da Confeitaria Sempre Doce 
+** Nome do Projeto ** : Site da Confeitaria Sempre Doce 
 **Equipe de Desenvolvimento**: Laura e Sophia
 
 ## 1.Visão geral do Sistema (Escopo)
